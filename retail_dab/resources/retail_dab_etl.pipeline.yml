@@ -18,3 +18,5 @@ resources:
           # We include every dependency defined by pyproject.toml by defining an editable environment
           # that points to the folder where pyproject.toml is deployed.
           - --editable ${workspace.file_path}
+      parameters:
+        source_location: '"/Volumes/retail/retail_sch/retail_input_files/"'
